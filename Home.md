@@ -5,22 +5,22 @@
 [--ext_cmdline[=[true | false]]] [--ext_hlstate[=[true | false]]]
 [--nvim=/path/to/nvim] [-- [args_to_nvim...]]`
 
-`--ext_multigrid`
+`--ext_multigrid`  
 Enables the `ext_multigrid` feature, allowing for grid movement and scrolling animations.  
 If specified with `=false`, the feature is disabled.  
 Default: Disabled  
 
-`--ext_popupmenu`
+`--ext_popupmenu`  
 Enables the `ext_popupmenu` feature, using an external popup menu widget.  
 If specified with `=false`, the feature is disabled.  
 Default: Disabled
 
-`--ext_cmdline`
+`--ext_cmdline`  
 Enables the `ext_cmdline` feature, which uses a custom command line widget.  
 If specified with `=false`, the feature is disabled.  
 Default: Disabled
 
-`--ext_hlstate`
+`--ext_hlstate`  
 Enables the `ext_hlstate` feature, which gives more information about highlights to `nvui`.  
 If specified with `=false`, this feature is disabled.  
 Note: Enabling this feature has been known to cause crashes and has no effect on the application, so it should be kept disabled.  
