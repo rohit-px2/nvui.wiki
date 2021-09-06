@@ -1,9 +1,69 @@
+# Build Instructions
+
+## Windows
+
+You need:
+- A compiler that supports C++17, I use Clang
+- CMake (> 3.19)
+- A generator, I use Ninja
+
+Instructions:  
+`git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
+`cd nvui`  
+`cmake -B build . -DCMAKE_TOOLCHAIN_FILE=.\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_BUILD_TYPE=(build type) -G (generator)`  
+`cmake --build build --target nvui --config (build type)`
+
+If you use MSVC / Visual Studio, by default the folder where the executable is built will be a subdirectory of the build directory.  
+This causes nvui to not be able to find the assets and the runtime vim file, since it expects the assets to be in "../assets" (where ../ is the parent directory of where the executable currently is) and the vim files to be in "../vim".
+
+## Linux
+
+You need:
+- Make
+- A C++ compiler that supports C++17, I use clang-12
+
+`git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
+`cd nvui`  
+
+For the next part you have two options.
+### Using vcpkg  
+`cmake -B build . -DCMAKE_TOOLCHAIN_FILE=./vcpkg/scripts/buildsystems/vcpkg.cmake -DCMAKE_BUILD_TYPE=Release`  
+`cmake --build build --target nvui --config Release`  
+
+### Without using vcpkg
+You need these packages:
+- Boost
+- fmt
+- Qt5 (5.15.2)
+- Catch2
+- msgpack C++ libraries
+
+`cmake -B build . -DCMAKE_BUILD_TYPE=Release`  
+`cmake --build build --target nvui --config Release`  
+
+## macOS
+
+You need:
+- Homebrew
+- A C++17 compiler
+
+`git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
+`cd nvui`  
+`brew install fmt boost qt@5 msgpack-cxx catch2`  
+`cmake -B build . -DCMAKE_BUILD_TYPE=Release`
+`cmake --build build --target nvui --config Release`
+
+
+
+
+<hr>
 
 # Configuration Options
 ## Command Line
 `nvui [--ext_multigrid[=[true | false]]] [--ext_popupmenu[=[true | false]]]
 [--ext_cmdline[=[true | false]]] [--ext_hlstate[=[true | false]]]
 [--nvim=/path/to/nvim] [-- [args_to_nvim...]]`
+
 
 `--ext_multigrid`  
 Enables the `ext_multigrid` feature, allowing for grid movement and scrolling animations.  
