@@ -27,6 +27,14 @@ You need:
 
 For the next part you have two options.
 ### Using vcpkg  
+Install these packages from the system package manager (example using Ubuntu):  
+`sudo apt-get install gperf autoconf build-essential libtool
+libgl1-mesa-dev libxi-dev libx11-dev libxext-dev
+libxkbcommon-x11-dev libglu1-mesa-dev libx11-xcb-dev
+'^libxcb.*-dev' libxrender-dev ninja-build curl
+zip unzip tar autopoint python
+`  
+
 `cmake -B build . -DCMAKE_TOOLCHAIN_FILE=./vcpkg/scripts/buildsystems/vcpkg.cmake -DCMAKE_BUILD_TYPE=Release`  
 `cmake --build build --target nvui --config Release`  
 
