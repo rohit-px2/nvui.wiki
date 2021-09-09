@@ -10,7 +10,7 @@ You need:
 Instructions:  
 `git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
 `cd nvui`  
-`cmake -B build . -DCMAKE_TOOLCHAIN_FILE=.\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_BUILD_TYPE=(build type) -G (generator)`  
+`cmd /C "cmake -B build . -DCMAKE_TOOLCHAIN_FILE=.\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_BUILD_TYPE=(build type) -G (generator)"`  
 `cmake --build build --target nvui --config (build type)`
 
 If you use MSVC / Visual Studio, by default the folder where the executable is built will be a subdirectory of the build directory.  
