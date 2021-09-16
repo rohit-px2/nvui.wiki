@@ -3,7 +3,7 @@
 ## Windows
 
 You need:
-- A compiler that supports C++17, I use Clang
+- A compiler that supports C++20 (at least the parts that are used), I use Clang
 - CMake (> 3.19)
 - A generator, I use Ninja
 
@@ -21,7 +21,7 @@ This causes nvui to not be able to find the assets and the runtime vim file, sin
 
 You need:
 - Make
-- A C++ compiler that supports C++17, I use clang-12
+- A C++ compiler that supports C++20, I use clang-12
 
 `git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
 `cd nvui`  
@@ -54,7 +54,7 @@ You need these packages:
 
 You need:
 - Homebrew
-- A C++17 compiler
+- A C++20 compiler
 
 `git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
 `cd nvui`  
