@@ -71,7 +71,7 @@ You need:
 ## Command Line
 `nvui [--ext_multigrid[=[true | false]]] [--ext_popupmenu[=[true | false]]]
 [--ext_cmdline[=[true | false]]] [--ext_hlstate[=[true | false]]]
-[--nvim=/path/to/nvim] [-- [args_to_nvim...]]`
+[--nvim=/path/to/nvim] [--titlebar[=[true | false]] [-- [args_to_nvim...]]`
 
 
 `--ext_multigrid`  
@@ -99,6 +99,10 @@ Default: Disabled
 Specifies where the location of the `nvim` executable is for `nvui` to use.  
 If this flag is not set, or the file at the specified path is not executable,  
 nvui defaults to the nvim executable in your PATH, and will show an error message if it could not be found.  
+
+`--titlebar`
+Enables the custom title bar. For more information about the custom title bar and customization options, see `:h nvui-titlebar`.
+The custom title bar may have issues and is disabled by default.
 
 `-- [args_to_nvim...]`  
 When you specify the `--` flag, any arguments after this flag will be forwarded to Neovim.
