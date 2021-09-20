@@ -100,8 +100,9 @@ Specifies where the location of the `nvim` executable is for `nvui` to use.
 If this flag is not set, or the file at the specified path is not executable,  
 nvui defaults to the nvim executable in your PATH, and will show an error message if it could not be found.  
 
-`--titlebar`
-Enables the custom title bar. For more information about the custom title bar and customization options, see `:h nvui-titlebar`.
+`--titlebar`  
+Enables the custom title bar.  
+For more information about the custom title bar and customization options, see `:h nvui-titlebar`.  
 The custom title bar may have issues and is disabled by default.
 
 `-- [args_to_nvim...]`  
