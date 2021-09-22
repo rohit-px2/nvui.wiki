@@ -59,7 +59,7 @@ You need:
 `git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
 `cd nvui`  
 `brew install fmt boost qt@5 msgpack-cxx catch2`  
-`export Qt_DIR=/usr/local/Cellar/qt@5/5.15.2/lib/cmake/Qt5` (or wherever your Qt5 installation is)  
+`export Qt5_DIR=/usr/local/Cellar/qt@5/5.15.2/lib/cmake/Qt5` (or wherever your Qt5 installation is)  
 `cmake -B build . -DCMAKE_BUILD_TYPE=Release`
 `cmake --build build --target nvui --config Release`
 
