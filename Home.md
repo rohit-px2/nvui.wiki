@@ -131,3 +131,15 @@ if vim.g.nvui then
   vim.cmd [[NvuiCmdFontFamily Jetbrains Mono]]
 end
 ```
+
+### Font Fallback
+nvui offers font fallback by setting multiple fonts.
+For example,  
+`set guifont=Consolas:h12,JetbrainsMono\ NF,Meiryo\ UI` will have this effect:
+- Use "Consolas" as the primary font with point size 12,  
+- Look in "JetbrainsMono NF" if a symbol is not found in "Consolas",
+- Look in "Meiryo UI" if a symbol is not found in "JetbrainsMono NF".
+
+The font options are set by the first font i.e. to set the font size you would write  
+`set guifont=First\ Font:h{size},Second\ Font,Third\ Font...`  
+There can not be any spaces between the commas separating each font.
