@@ -93,7 +93,7 @@ Default: Disabled
 `--ext_hlstate`  
 Enables the `ext_hlstate` feature, which gives more information about highlights to `nvui`.  
 If specified with `=false`, this feature is disabled.  
-Note: Enabling this feature has been known to cause crashes and has no effect on the application, so it should be kept disabled.  
+<b>Note: Enabling this feature has been known to cause crashes and has no effect on the application, so it should be kept disabled.</b>  
 Default: Disabled  
 
 `--nvim=/path/to/nvim`  
