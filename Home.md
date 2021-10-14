@@ -51,7 +51,7 @@ You need these packages:
 `cmake --build build --target nvui --config Release`  
 
 #### Arch Linux
-- Build without vcpkg
+
 1. Dependencies
 
 ```bash
