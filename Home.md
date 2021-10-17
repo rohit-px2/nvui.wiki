@@ -112,7 +112,7 @@ You need:
 ## Command Line
 `nvui [--ext_multigrid[=[true | false]]] [--ext_popupmenu[=[true | false]]]
 [--ext_cmdline[=[true | false]]] [--ext_hlstate[=[true | false]]]
-[--nvim=/path/to/nvim] [--titlebar[=[true | false]] [-- [args_to_nvim...]]`
+[--nvim=/path/to/nvim] [--detached] [--titlebar[=[true | false]] [-- [args_to_nvim...]]`
 
 
 `--ext_multigrid`  
@@ -149,6 +149,10 @@ The custom title bar may have issues and is disabled by default.
 `-- [args_to_nvim...]`  
 When you specify the `--` flag, any arguments after this flag will be forwarded to Neovim.
 
+`--detached`  
+Detaches the process from your terminal, so you can use your terminal for other things while running nvui.  
+For Windows, this isn't needed since nvui auto-detaches (in release builds only).
+
 ## Configuration in Vim
 
 nvui defines the variable `g:nvui=1` so you can hide your configuration behind an existence check of this variable.  
@@ -183,3 +187,13 @@ For example,
 The font options are set by the first font i.e. to set the font size you would write  
 `set guifont=First\ Font:h{size},Second\ Font,Third\ Font...`  
 There can not be any spaces between the commas separating each font.
+
+### IMEs
+nvui supports IMEs, and offers some commands to disable/enable IME support at runtime.  
+One case you may have is if you wish to use an IME in Insert mode, but disable it while in other modes.  
+In this case, you can define some `autocmd`s to disable/enable the IME accordingly:  
+```vim
+autocmd InsertEnter * NvuiIMEEnable
+autocmd InsertLeave * NvuiIMEDisable
+```
+You can also see `:h nvui-ime` for more information.
