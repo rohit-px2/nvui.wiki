@@ -196,4 +196,16 @@ In this case, you can define some `autocmd`s to disable/enable the IME according
 autocmd InsertEnter * NvuiIMEEnable
 autocmd InsertLeave * NvuiIMEDisable
 ```
+
 You can also see `:h nvui-ime` for more information.
+
+### Customizing the title bar text
+You can change what the title bar displays by overriding the Vim function `NvuiGetTitle()` to return a different string.  
+By default the NvuiGetTitle() function returns "nvui", and the tails of the directory you are in and the current file.  
+One example of overriding this would be to display only the full path of the current file you are on:
+```vim
+" Titlebar text will be something like "nvui • D:\Dev\file.txt"
+function! NvuiGetTitle()
+  return join(split("nvui," . expand("%:p"), ","), g:nvui_tb_separator)
+endfunction
+```
