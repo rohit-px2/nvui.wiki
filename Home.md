@@ -44,8 +44,8 @@ You need these packages:
 - Boost
 - fmt
 - Qt5 (5.15.2)
-- Catch2
 - msgpack C++ libraries
+- Catch2 (only if building tests)
 
 `cmake -B build . -DCMAKE_BUILD_TYPE=Release`  
 `cmake --build build --target nvui --config Release`  
