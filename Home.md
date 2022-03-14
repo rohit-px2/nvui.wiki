@@ -11,8 +11,8 @@ Instructions:
 <b>Note: Use `cmd` as the shell for these commands.</b>  
 `git clone https://github.com/rohit-px2/nvui.git --recurse-submodules`  
 `cd nvui`  
-`cmake -B build . -DCMAKE_TOOLCHAIN_FILE=.\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_BUILD_TYPE=(build type) -G (generator)`  
-`cmake --build build --target nvui --config (build type)`
+`cmake -B build . -DCMAKE_TOOLCHAIN_FILE=.\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_BUILD_TYPE=Release -G (generator)`  
+`cmake --build build --target nvui --config Release`
 
 If you use MSVC / Visual Studio, by default the folder where the executable is built will be a subdirectory of the build directory.  
 This causes nvui to not be able to find the assets and the runtime vim file, since it expects the assets to be in "../assets" (where ../ is the parent directory of where the executable currently is) and the vim files to be in "../vim".
